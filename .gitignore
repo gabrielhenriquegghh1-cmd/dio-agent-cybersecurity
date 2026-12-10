@@ -1,0 +1,17 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos locais do harness
+.claude/settings.local.json
+.antigravity/
+*.local
+
+# Python e bancos de laboratório
+__pycache__/
+*.pyc
+*.db
+
+# Logs e temporários
+*.log
+.tmp/
